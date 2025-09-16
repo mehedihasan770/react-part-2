@@ -40,3 +40,25 @@
 .read-the-docs {
   color: #888;
 }
+
+.card{
+  border: 2px solid gold;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+ margin-top: 10px;
+}
+.styless{
+  background-color: #202020;
+  border-radius: 20px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.imgheight{
+  height: 333px;
+  overflow: hidden;
+  border-radius: 20px;
+  width:fit-content;
+  margin: auto;
+}
